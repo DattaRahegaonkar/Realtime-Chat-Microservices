@@ -1,0 +1,19 @@
+{
+  "name": "online-chatting-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Online Chatting App — microservices",
+  "workspaces": [
+    "frontend",
+    "services/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "eslint": "^9.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
